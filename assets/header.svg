@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 50 1200 220">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#05050d"/>
@@ -19,10 +19,6 @@
       <stop offset="0" stop-color="#ff8a00"/>
       <stop offset="0.4" stop-color="#ff2d95"/>
       <stop offset="1" stop-color="#5b3cff"/>
-    </linearGradient>
-    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#e9d5ff"/>
     </linearGradient>
     <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
       <feGaussianBlur stdDeviation="10"/>
@@ -93,16 +89,4 @@
   </g>
 
   <rect width="1200" height="300" fill="url(#vignette)"/>
-
-  <!-- Title -->
-  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">
-    <text x="600" y="128" font-size="58" font-weight="700" fill="url(#title)" letter-spacing="1">
-      Luis Piquín Rey
-      <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/>
-    </text>
-    <text x="600" y="172" font-size="20" fill="#d8c7ff" letter-spacing="3" opacity="0">
-      BACKEND DEVELOPER · SOFTWARE ARCHITECTURE · CLOUD &amp; AI
-      <animate attributeName="opacity" values="0;0.9" begin="0.6s" dur="1.2s" fill="freeze"/>
-    </text>
-  </g>
 </svg>

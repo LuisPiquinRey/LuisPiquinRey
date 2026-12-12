@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/header.svg" alt="Luis Piquín Rey — Backend Developer · Software Architecture · Cloud &amp; AI" />
+<img width="100%" src="./assets/header-waves.svg" alt="Luis Piquín Rey — Backend Developer · Software Architecture · Cloud &amp; AI" />
 
 <div align="center">
 
